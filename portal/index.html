@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IT Help Desk Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="top-header">
+      <h1>IT Help Desk Portal</h1>
+    </header>
+
+    <div class="layout">
+      <main>
+        <section id="report-form" class="box">
+          <h2>Submit an IT concern</h2>
+          <p>Fields marked * are required.</p>
+
+          <form action="#" method="post">
+            <p>
+              <label for="emp-id">Employee ID *</label>
+              <input
+                type="text"
+                id="emp-id"
+                name="employee_id"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="full-name">Full name *</label>
+              <input type="text" id="full-name" name="full_name" required />
+            </p>
+
+            <p>
+              <label for="email">Company email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="department">Department *</label>
+              <input
+                type="text"
+                id="department"
+                name="department"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="category">Issue category *</label>
+              <input
+                type="text"
+                id="category"
+                name="category"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="date-reported">Date reported *</label>
+              <input
+                type="text"
+                id="date-reported"
+                name="date_reported"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="description">Issue description *</label>
+              <textarea
+                id="description"
+                name="description"
+                rows="5"
+                required
+              ></textarea>
+            </p>
+
+            <p>
+              <label for="attachment">Attached file name</label>
+              <input
+                type="text"
+                id="attachment"
+                name="attachment"
+              />
+            </p>
+
+            <button type="submit">Send issue</button>
+          </form>
+        </section>
+
+        <section id="ticket-list" class="box">
+          <h2>Sample support tickets</h2>
+
+          <table>
+            <caption>
+              Recent IT tickets (sample data)
+            </caption>
+            <thead>
+              <tr>
+                <th>Ticket</th>
+                <th>Employee</th>
+                <th>Category</th>
+                <th>Date reported</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#101</td>
+                <td>Fatima Santos</td>
+                <td>Network</td>
+                <td>Nov 23, 2026</td>
+                <td>In progress</td>
+              </tr>
+              <tr>
+                <td>#102</td>
+                <td>Shyla Reyes</td>
+                <td>Hardware</td>
+                <td>Nov 24, 2026</td>
+                <td>Open</td>
+              </tr>
+              <tr>
+                <td>#103</td>
+                <td>Maria Cruz</td>
+                <td>Account</td>
+                <td>Nov 25, 2026</td>
+                <td>Resolved</td>
+              </tr>
+              <tr>
+                <td>#104</td>
+                <td>Shaina Lim</td>
+                <td>Software</td>
+                <td>Nov 26, 2026</td>
+                <td>In progress</td>
+              </tr>
+              <tr>
+                <td>#105</td>
+                <td>Grace Tan</td>
+                <td>Hardware</td>
+                <td>Nov 27, 2026</td>
+                <td>Open</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+
+      <aside id="help-box">
+        <h2>Quick help</h2>
+        <h3>Before you submit</h3>
+        <ul>
+          <li>Restart your device.</li>
+          <li>Check your cable or Wi-Fi.</li>
+          <li>Write down any error message.</li>
+        </ul>
+        <h3>Urgent?</h3>
+        <p>Call the help desk at local 1234.</p>
+      </aside>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Company IT Department</p>
+    </footer>
+  </body>
+</html>
